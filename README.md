@@ -3,87 +3,52 @@
 ### Backend Engineering · AI Systems · Problem Solving
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+reliable+backend+systems;Exploring+AI+engineering;Learning+by+building+real+projects;Breaking+things+to+understand+them" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=false&vCenter=true&width=600&lines=Building+reliable+backend+systems;Exploring+AI+engineering+%26+voice+pipelines;Learning+Ruby+on+Rails;Breaking+things+to+understand+them" alt="Typing SVG" />
 </a>
 
 <p>
-  <a href="https://github.com/kushalv06">
-    <img src="https://img.shields.io/badge/GitHub-kushalv06-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
   <a href="https://www.linkedin.com/in/kushal-v-128b4b279/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://leetcode.com/kushal_v06">
+    <img src="https://img.shields.io/badge/LeetCode-400%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="mailto:kushalv1908@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
-
-</div>
 
 ---
 
-## About Me
+## Highlights
 
-I'm a Computer Science Engineering student interested in understanding how software systems work under the hood.
-
-- 💻 Software Development Engineer Intern at **Orato AI**
-- ⚙️ Interested in backend engineering, API design, and system reliability
-- 🤖 Exploring LLMs, speech processing, and AI-powered applications
-- 🧩 Solved **300+ problems on LeetCode**
-
-## Experience
-
-### Software Development Engineer Intern · Orato AI
-*August 2026 – Present*
-
-- Implemented campaign auto-pause functionality and worked on resume-related behavior.
-- Worked on timezone-aware campaign scheduling and rescheduling.
-- Explored backend workflows for AI voice agents, including LLM, STT, and TTS integrations.
-- Investigated WebSocket-based voice streaming and usage tracking for AI services.
-
-**Tech:** Node.js · TypeScript · Express.js · MongoDB · WebSockets · AI integrations
+- 💻 **Ex-SDE Intern @ Orato** *(Aug 2026 - Nov 2026)*: Built LLM/STT/TTS fallback pipelines (timeouts & circuit breakers), usage/COGS rollups, and timezone-aware scheduling with TypeScript and MERN.
+- 🌱 **Currently Learning:** Ruby & Ruby on Rails, plus diving deeper into AI workflows and backend system design.
+- 🏆 **Reliance Foundation Undergraduate Scholar** (selected among 5,000 students across India).
 
 ## Tech Stack
 
-<div align="center">
-
-### Languages
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts" alt="C, C++, Python, JavaScript, TypeScript" />
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind" alt="React, HTML, CSS, Tailwind CSS" />
-
-### Backend & Databases
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis" alt="Node.js, Express, MongoDB, MySQL, Redis" />
-
-### Tools
-<img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode" alt="Git, GitHub, Postman, Docker, VS Code" />
-
-</div>
-
-## Currently Exploring
-
-- Building AI-powered applications with LLM integrations
-- Voice pipelines using speech-to-text and text-to-speech
-- Backend architecture, databases, and system design
-- Retrieval-based approaches for searching personal knowledge
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kushalv06&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushalv06&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-
+**Core Stack**
 <br/>
+<img src="https://skillicons.dev/icons?i=ts,js,cpp,python,c,react,tailwind,nodejs,express,mongodb" alt="Core Stack" />
 
-<img src="https://streak-stats.demolab.com?user=kushalv06&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+**Tools & Platforms**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vite,vercel,vscode" alt="Tools" />
 
-</div>
+**Learning**
+<br/>
+<img src="https://skillicons.dev/icons?i=ruby,rails" alt="Ruby and Ruby on Rails" />
 
----
+## GitHub Stats
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=kushalv06&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushalv06&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+</p>
 
 <div align="center">
 
 *Building. Debugging. Understanding.*
 
 </div>
-```
