@@ -10,9 +10,6 @@
   <a href="https://www.linkedin.com/in/kushal-v-128b4b279/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/kushal_v06">
-    <img src="https://img.shields.io/badge/LeetCode-400%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
   <a href="mailto:kushalv1908@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -39,13 +36,6 @@
 **Learning**
 <br/>
 <img src="https://skillicons.dev/icons?i=ruby,rails" alt="Ruby and Ruby on Rails" />
-
-## GitHub Stats
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=kushalv06&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushalv06&layout=compact&theme=github_dark&hide_border=true&hide=jupyter%20notebook&v=2" alt="Most used languages" />
-</p>
 
 <div align="center">
 
